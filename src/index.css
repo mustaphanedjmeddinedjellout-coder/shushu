@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+html {
+  /* One continuous night — the story never scrolls out of the sky. */
+  overflow: hidden;
+}
+
+body {
+  margin: 0;
+  background-color: #020617;
+  color: #ffffff;
+  overflow: hidden;
+  overscroll-behavior: none;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  touch-action: manipulation;
+}
+
+/* Soft, barely-there scrollbar for the letter */
+.letter-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 247, 214, 0.18) transparent;
+}
+.letter-scroll::-webkit-scrollbar {
+  width: 4px;
+}
+.letter-scroll::-webkit-scrollbar-thumb {
+  background: rgba(255, 247, 214, 0.18);
+  border-radius: 999px;
+}
+.letter-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* Gentle glow used by headings */
+.text-glow {
+  text-shadow: 0 0 28px rgba(255, 247, 214, 0.28);
+}
+.text-glow-gold {
+  text-shadow: 0 0 32px rgba(255, 209, 102, 0.45);
+}
